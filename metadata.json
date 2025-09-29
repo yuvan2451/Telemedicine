@@ -1,0 +1,8 @@
+{
+  "name": "Rural Health Login",
+  "description": "A clean, minimal, and accessible login interface for a healthcare app designed for rural users, featuring phone number and OTP verification.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}

@@ -1,0 +1,1 @@
+export const logo = `https://res.cloudinary.com/dc8qhvyoq/image/upload/v1758710493/sanjivani_mxzhus.jpg`;
